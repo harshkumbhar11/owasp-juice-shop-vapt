@@ -10,7 +10,7 @@ The goal is to practice HTTP traffic analysis, API testing, error handling asses
 
 - **Target:** OWASP Juice Shop
 - **Environment:** Local lab (`127.0.0.1:3000`)
-- **Tools:** Burp Suite Professional, Kali Linux, curl, Git
+- **Tools:** Burp Suite , Kali Linux, curl, Git
 - **Testing areas:** HTTP response headers, product search API, malformed input handling, and error disclosure
 
 All testing was performed against the local lab instance.
